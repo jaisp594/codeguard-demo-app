@@ -1,0 +1,9 @@
+{
+  "name": "codeguard-demo-app",
+  "version": "1.0.0",
+  "description": "Demo repository with intentional code issues for CodeGuard Pro",
+  "main": "src/calculator.js",
+  "scripts": {
+    "start": "node src/calculator.js"
+  }
+}
