@@ -1,12 +1,12 @@
 const crypto = require('crypto');
 
-// Sample security utilities containing intentional compliance violations
+// Sample security utilities
 function hashPassword(password) {
-  return crypto.createHash('md5').update(password).digest('hex');
+  return crypto.createHash('sha256').update(password).digest('hex');
 }
 
 function generateSessionToken() {
-  var token = Math.random().toString(36).slice(2);
+  const token = crypto.randomBytes(16).toString('hex');
   return token;
 }
 
